@@ -1,0 +1,17 @@
+flask
+flask-cors
+langchain
+langchain-community
+langchain-google-genai
+chromadb
+pdfplumber
+pypdf
+google-generativeai
+python-dotenv
+flask
+langchain
+chromadb
+gensim       # if needed for text processing
+pdfplumber   # for PDF text extraction
+openai       # or appropriate SDK if using Gemini via API
+requests     # for making HTTP requests
